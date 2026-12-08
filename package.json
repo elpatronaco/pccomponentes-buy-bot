@@ -25,7 +25,7 @@
   },
   "homepage": "https://github.com/elpatronaco/pccomponentes-buy-bot#readme",
   "dependencies": {
-    "chalk": "^6.0.1",
+    "chalk": "^4.1.0",
     "ghost-cursor": "^1.1.5",
     "puppeteer": "^8.0.0",
     "puppeteer-extra": "^3.1.18",
